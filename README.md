@@ -20,7 +20,7 @@ I'm the founding engineer of **[Synapse](https://asksynapse.in)**, a live multi-
  
 💼 Before Synapse, I was a **Full Stack Developer at DVIKA NEXT-GEN**, building Node.js REST APIs, RBAC and SSR Next.js dashboards for an enterprise ERP platform.
  
-🎓 B.Tech CSE, VIT Bhopal University (2025) · 🧩 I solve DSA problems in C++
+🎓 B.Tech CSE, VIT Bhopal University (2025) · 
  
 ## 🚀 Featured Project
 | Project | What it does | Stack |
