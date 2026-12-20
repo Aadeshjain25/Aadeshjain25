@@ -38,7 +38,7 @@ I'm the founding engineer of **[Synapse](https://asksynapse.in)**, a live multi-
  
 # 📊 GitHub Stats:
 ![](https://github-readme-streak-stats.herokuapp.com/?user=Aadeshjain25&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Aadeshjain25&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact&card_width=495)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Aadeshjain25&theme=radical&hide_border=false&layout=compact&card_width=495&langs_count=6&cache_seconds=21600)username=Aadeshjain25&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact&card_width=495)<br/>
  
 <!--![](https://github-readme-stats.vercel.app/api?username=Aadeshjain25&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>-->
  
